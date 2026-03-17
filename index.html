@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ວົງຈອນລະບົບຍິງນ້ຳ DC 12V</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    color: #1a1a2e;
+    padding: 24px;
+    min-height: 100vh;
+  }
+  h1 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #0d1b2a;
+  }
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .section {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    border-left: 5px solid #3B8BD4;
+  }
+  .section.green  { border-left-color: #1D9E75; }
+  .section.amber  { border-left-color: #EF9F27; }
+  .section.purple { border-left-color: #7F77DD; }
+  .section h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #3B8BD4;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 26px;
+    flex-shrink: 0;
+  }
+  .section.green  .badge { background: #1D9E75; }
+  .section.amber  .badge { background: #EF9F27; }
+  .section.purple .badge { background: #7F77DD; }
+
+  /* Step list */
+  .steps { list-style: none; counter-reset: step; }
+  .steps li {
+    counter-increment: step;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .steps li:last-child { border-bottom: none; }
+  .steps li::before {
+    content: counter(step);
+    min-width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #e8f1fb;
+    color: #185FA5;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 26px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .section.green .steps li::before  { background: #e1f5ee; color: #0F6E56; }
+  .section.amber .steps li::before  { background: #faeeda; color: #854F0B; }
+  .section.purple .steps li::before { background: #eeedfe; color: #534AB7; }
+
+  code {
+    background: #f0f4f8;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 13px;
+    font-family: monospace;
+    color: #185FA5;
+  }
+  .arrow { color: #3B8BD4; font-weight: 700; margin: 0 4px; }
+
+  /* Diagram SVG container */
+  .diagram-wrap {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  }
+  .diagram-wrap h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #0d1b2a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* Parts table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  th {
+    background: #f0f4f8;
+    padding: 9px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    color: #555;
+  }
+  td {
+    padding: 9px 12px;
+    border-top: 1px solid #f0f0f0;
+  }
+  tr:hover td { background: #fafbff; }
+  .qty {
+    display: inline-block;
+    background: #e8f1fb;
+    color: #185FA5;
+    border-radius: 12px;
+    padding: 1px 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 24px;
+    padding-bottom: 16px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>⚡ ວົງຈອນລະບົບຍິງນ້ຳ DC 12V</h1>
+
+  <!-- Parts list -->
+  <div class="diagram-wrap">
+    <h2>📦 ລາຍການອຸປະກອນທັງໝົດ</h2>
+    <table>
+      <thead>
+        <tr><th>ອຸປະກອນ</th><th>ຈຳນວນ</th><th>ໝາຍເຫດ</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ມໍເຕີໄຟຟ້າ DC</td><td><span class="qty">1</span></td><td>12V</td></tr>
+        <tr><td>ແບັດເຕີລີ</td><td><span class="qty">1</span></td><td>12V</td></tr>
+        <tr><td>ສະວິດ (Switch)</td><td><span class="qty">1</span></td><td>ປິດ/ເປີດ</td></tr>
+        <tr><td>ສາຍໄຟ</td><td><span class="qty">ພໍໃຊ້</span></td><td>ສີ່ວ່ຽງ ສີດຳ/ສີແດງ</td></tr>
+        <tr><td>ທໍ່ຢາງ</td><td><span class="qty">2</span></td><td>ດູດ + ສົ່ງ</td></tr>
+        <tr><td>ຝາກະຕຸກນ້ຳ</td><td><span class="qty">2</span></td><td>ເຮັດເປັນຫ້ອງປັ໊ມ</td></tr>
+        <tr><td>ໃບພັດຂະໜາດນ້ອຍ</td><td><span class="qty">1</span></td><td>ໃສ່ໃນຫ້ອງປັ໊ມ</td></tr>
+        <tr><td>ກາວຮ້ອນ / ກາວຕິດ</td><td><span class="qty">ພໍໃຊ້</span></td><td>—</td></tr>
+        <tr><td>ຖານໄມ້ / ພາສຕິກ</td><td><span class="qty">1</span></td><td>ຕິດທຸກອຸປະກອນ</td></tr>
+        <tr><td>ພາຊະນະໃສ່ນ້ຳ</td><td><span class="qty">1-2</span></td><td>ຕ້ົນທາງ ແລະ ປາຍທາງ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Circuit diagram SVG -->
+  <div class="diagram-wrap">
+    <h2>🔌 ແຜນຜັງວົງຈອນ</h2>
+    <svg width="100%" viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="#3B8BD4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+      <!-- Wires top (positive) -->
+      <polyline points="90,55 90,35 340,35 560,35 560,55" fill="none" stroke="#E24B4A" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Wires bottom (negative) -->
+      <polyline points="90,135 90,165 560,165 560,135" fill="none" stroke="#444" stroke-width="2" stroke-dasharray="6 3" stroke-linecap="round"/>
+
+      <!-- Battery -->
+      <rect x="40" y="55" width="100" height="80" rx="10" fill="#FAEEDA" stroke="#EF9F27" stroke-width="1.5"/>
+      <text x="90" y="92" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="600" fill="#854F0B">ແບັດ 12V</text>
+      <text x="90" y="110" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#BA7517">+ / −</text>
+
+      <!-- Switch -->
+      <rect x="260" y="22" width="100" height="38" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="1.5"/>
+      <text x="310" y="45" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#0F6E56">ສະວິດ</text>
+
+      <!-- Motor -->
+      <rect x="510" y="55" width="100" height="80" rx="10" fill="#E6F1FB" stroke="#3B8BD4" stroke-width="1.5"/>
+      <text x="560" y="92" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="600" fill="#185FA5">ມໍເຕີ</text>
+      <text x="560" y="110" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11" fill="#378ADD">DC 12V</text>
+      <circle cx="560" cy="95" r="24" fill="none" stroke="#378ADD" stroke-width="1" opacity="0.5"/>
+
+      <!-- Labels -->
+      <text x="200" y="30" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10" fill="#E24B4A">ສາຍ + (ສີແດງ)</text>
+      <text x="400" y="180" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10" fill="#666">ສາຍ − (ສີດຳ)</text>
+    </svg>
+  </div>
+
+  <!-- Step 1 -->
+  <div class="section amber">
+    <h2><span class="badge">①</span> ຕໍ່ວົງຈອນໄຟຟ້າ</h2>
+    <ol class="steps">
+      <li>ຕໍ່ <code>ສາຍສີແດງ (+)</code> ຈາກຂົ້ວ <strong>+</strong> ຂອງແບັດ → ໄປຫາຂາໜຶ່ງຂອງສະວິດ</li>
+      <li>ຕໍ່ <code>ສາຍສີແດງ</code> ຈາກຂາອື່ນຂອງສະວິດ → ໄປຫາຂາ <strong>+</strong> ຂອງມໍເຕີ</li>
+      <li>ຕໍ່ <code>ສາຍສີດຳ (−)</code> ຈາກຂາ <strong>−</strong> ຂອງມໍເຕີ → ກັບຄືນໄປຂົ້ວ <strong>−</strong> ຂອງແບັດ</li>
+      <li>ກວດສອບວ່າສາຍໄຟທຸກເສັ້ນຕໍ່ແໜ້ນ ບໍ່ໃຫ້ ສາຍ + ແລະ − ແຕະກັນໂດຍກົງ</li>
+    </ol>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="section purple">
+    <h2><span class="badge">②</span> ເຮັດຫ້ອງປັ໊ມຈາກຝາກະຕຸກ</h2>
+    <ol class="steps">
+      <li>ເຈາະຮູ <strong>ຂ້າງ</strong> ຝາກະຕຸກທຳອິດ 2 ຮູ (ດ້ານດູດ + ດ້ານສົ່ງ)</li>
+      <li>ຕິດໃບພັດຂະໜາດນ້ອຍໄວ້ <strong>ໃນ</strong> ຝາກະຕຸກ — ໃຫ້ໃບພັດຢູ່ກາງ</li>
+      <li>ສວຍຝາກະຕຸກທີ 2 ເຂົ້າໄວ້ ໃຫ້ 2 ຝາປະກົບກັນ ຕາກໃຫ້ສະໜິດ</li>
+      <li>ຕໍ່ <strong>ເພົາໃບພັດ</strong> ເຂົ້າກັບ <strong>ເພົາມໍເຕີ</strong> ໃຊ້ຫຼອດຢາງນ້ອຍ ຫຼື ຄັບໂດຍກົງ</li>
+      <li>ທາກາວຮ້ອນ ຕາມຂໍ້ຕໍ່ທັງໝົດ ໃຫ້ ນ້ຳ ບໍ່ຮົ່ວ</li>
+    </ol>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="section green">
+    <h2><span class="badge">③</span> ຕໍ່ທໍ່ນ້ຳ</h2>
+    <ol class="steps">
+      <li><strong>ທໍ່ດູດ:</strong> ຕໍ່ຈາກ ພາຊະນະນ້ຳ → ໃສ່ຮູດ້ານດູດຂອງຫ້ອງປັ໊ມ</li>
+      <li><strong>ທໍ່ສົ່ງ:</strong> ຕໍ່ຈາກ ຮູດ້ານສົ່ງຂອງຫ້ອງປັ໊ມ → ໄປຫາຈຸດໝາຍ</li>
+      <li>ຖ້າທໍ່ຮົ່ວ ໃຫ້ ຕໍ່ກາວຮ້ອນ ຫຼື ໃຊ້ສາຍຮັດທໍ່ (cable tie)</li>
+    </ol>
+  </div>
+
+  <!-- Step 4 -->
+  <div class="section">
+    <h2><span class="badge">④</span> ຕິດຕັ້ງໃສ່ຖານ ແລະ ທົດສອບ</h2>
+    <ol class="steps">
+      <li>ຕິດ ແບັດ, ສະວິດ, ມໍເຕີ+ຫ້ອງປັ໊ມ ໃສ່ຖານໄມ້ / ພາສຕິກ ດ້ວຍກາວຮ້ອນ</li>
+      <li>ຮັບປະກັນ ສາຍໄຟ ແລະ ທໍ່ຢາງ ບໍ່ຖືກໃບພັດ</li>
+      <li>ໃສ່ນ້ຳໃນພາຊະນະ ໃຫ້ ປາຍທໍ່ດູດ ຈົ່ມຢູ່ໃຕ້ນ້ຳ</li>
+      <li>ກົດ <code>ສະວິດ ON</code> — ມໍເຕີຈະໝຸນ ແລະ ນ້ຳຈະຖືກດູດ ຈາກນັ້ນຍິງອອກທໍ່ ✓</li>
+    </ol>
+  </div>
+
+  <!-- Flow diagram text -->
+  <div class="diagram-wrap">
+    <h2>🔄 ການໄຫຼຂອງລະບົບ</h2>
+    <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px;padding:8px 0">
+      <span style="background:#FAEEDA;color:#854F0B;padding:6px 14px;border-radius:20px;font-weight:600">ແບັດ 12V</span>
+      <span style="color:#3B8BD4;font-size:18px">→</span>
+      <span style="background:#E1F5EE;color:#0F6E56;padding:6px 14px;border-radius:20px;font-weight:600">ສະວິດ</span>
+      <span style="color:#3B8BD4;font-size:18px">→</span>
+      <span style="background:#E6F1FB;color:#185FA5;padding:6px 14px;border-radius:20px;font-weight:600">ມໍເຕີ DC</span>
+      <span style="color:#3B8BD4;font-size:18px">→</span>
+      <span style="background:#EEEDFE;color:#534AB7;padding:6px 14px;border-radius:20px;font-weight:600">ໃບພັດໝຸນ</span>
+      <span style="color:#1D9E75;font-size:18px">→</span>
+      <span style="background:#E1F5EE;color:#0F6E56;padding:6px 14px;border-radius:20px;font-weight:600">ດູດ+ຍິງນ້ຳ</span>
+    </div>
+  </div>
+
+  <footer>ສ້າງດ້ວຍ Claude · ລະບົບຍິງນ້ຳ DC 12V ງ່າຍໆ</footer>
+</div>
+</body>
+</html>
